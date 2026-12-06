@@ -52,15 +52,15 @@ function money(n){ return '₹'+Number(n).toLocaleString('en-IN'); }
 function courseName(id){ return state.courses.find(c=>c.id===id)?.title || 'Course'; }
 function toast(message){ const el=$('#toast'); el.textContent=message; el.classList.add('show'); clearTimeout(toastTimer); toastTimer=setTimeout(()=>el.classList.remove('show'),2900); }
 function showPage(which){
+  if(which==='admin'){ window.location.assign('/faculty-console/'); return; }
   $('#publicPage').classList.toggle('hidden',which!=='home');
   $('#studentPage').classList.toggle('hidden',which!=='student');
-  $('#adminPage').classList.toggle('hidden',which!=='admin');
-  $$('.nav-link').forEach(b=>b.classList.toggle('active',b.dataset.nav===which));
+  $('#adminPage').classList.add('hidden');
+  $('.nav-link').forEach(b=>b.classList.toggle('active',b.dataset.nav===which));
   $('.main-nav').classList.remove('open');
   window.scrollTo({top:0,behavior:'smooth'});
   if(which==='home'){renderPublicCourses();}
   if(which==='student'){renderStudent();}
-  if(which==='admin'){renderAdmin();}
 }
 function renderBrand(){
   $('#brandName').textContent=state.brand; $('#footerBrand').textContent=state.brand; $('#footerBrandText').textContent=state.brand;

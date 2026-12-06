@@ -1,0 +1,12 @@
+{
+  "name": "bhandari-classes-demo",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Bhandari Classes LMS demo with protected Cloudinary media uploads",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "cloudinary": "^2.7.0"
+  }
+}
