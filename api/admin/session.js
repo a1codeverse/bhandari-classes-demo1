@@ -5,7 +5,7 @@ const {
   clearSessionCookie,
   isAdmin,
   readBody
-} = require("../_lib/admin-auth");
+} = require("../../lib/admin-auth");
 
 module.exports = function handler(req, res) {
   res.setHeader("Cache-Control", "no-store");

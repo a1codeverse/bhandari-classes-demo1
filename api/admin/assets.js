@@ -1,5 +1,5 @@
 const cloudinary = require("cloudinary").v2;
-const { getEnv, requireAdmin } = require("../_lib/admin-auth");
+const { getEnv, requireAdmin } = require("../../lib/admin-auth");
 
 function configureCloudinary() {
   cloudinary.config({

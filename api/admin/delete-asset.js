@@ -1,5 +1,5 @@
 const cloudinary = require("cloudinary").v2;
-const { getEnv, requireAdmin, readBody } = require("../_lib/admin-auth");
+const { getEnv, requireAdmin, readBody } = require("../../lib/admin-auth");
 
 module.exports = async function handler(req, res) {
   res.setHeader("Cache-Control", "no-store");
